@@ -1,0 +1,34 @@
+[
+  {
+    "id": "J-20261202-001",
+    "date": "2026-12-02",
+    "kind": "Founding dialogue · curated",
+    "title": "From a philosophical conversation to a living foresight engine",
+    "sections": [
+      {
+        "heading": "The original question",
+        "body": "Bạn là nhà triết học cyber tầm vũ trụ. Hãy dự báo liệu công nghệ tiếp theo của thế giới là gì sau computing silic chip và AI boom.\n\nThe founding thesis above preserves the substantive answer: programmable reality, AI as a reality compiler, seven candidate frontiers, multi-substrate computing, energy, civilization scale, and the philosophical question of meaning."
+      },
+      {
+        "heading": "From essay to knowledge base",
+        "body": "The next question was to name a repository, publish the forecasts as a web app, and go further by building an engine that periodically compares predictions with reality. RealityAxis was chosen over civilization-engine, future-ontology, cosmic-axis and post-silicon because it can encompass both technology and civilization. Its guiding cycle is Predict. Observe. Falsify. Evolve."
+      },
+      {
+        "heading": "Why operationalize the predictions?",
+        "body": "A philosophical thesis cannot be validated by counting favorable news. Seven independent proxy forecasts were created with explicit resolution rules and deadlines. Their initial subjective priors (70%, 65%, 75%, 40%, 40%, 60%, 45%) are distinct from the earlier qualitative impact scores. The registry preserves the original claims and chronology. Evidence may support, contradict or be neutral; proposals are not approved revisions."
+      },
+      {
+        "heading": "A falsifiable observatory",
+        "body": "Use Git as an append-only canonical store; publish a static observatory. Keep provenance and uncertainty visible. Use a weekly evidence and forecasting cycle, monthly trend review, quarterly thesis challenge and eventually daily candidate ingestion. Backtest against simple baselines, preserve counterarguments and measure calibration only when sufficient forecasts resolve."
+      },
+      {
+        "heading": "Editorial mandate",
+        "body": "Publish almost all substantive RealityAxis discussions with light editing rather than compressing them into executive summaries. Keep questions, reasoning, disagreements, tables, diagrams, historical versions and decisions. Exclude personal details, credentials, internal company material and repetition. Do not convert an unverified claim into a fact. Preserve the distinction between conceptual essays, proposed forecasts and verified observations."
+      },
+      {
+        "heading": "Status and next steps",
+        "body": "Pages was reported enabled by the project owner. A weekly research automation was configured for Sunday 09:00 ICT; daily ingestion and the quantitative engine remain planned. The 30-day target is an alpha integration milestone, not proof of calibrated foresight."
+      }
+    ]
+  }
+]
