@@ -30,5 +30,37 @@
         "body": "Pages was reported enabled by the project owner. A weekly research automation was configured for Sunday 09:00 ICT; daily ingestion and the quantitative engine remain planned. The 30-day target is an alpha integration milestone, not proof of calibrated foresight."
       }
     ]
+  },
+  {
+    "id": "J-20261204-REF-001",
+    "date": "2026-12-04",
+    "kind": "Reference study · external forecast / RealityAxis analysis",
+    "title": "Daniel Kokotajlo: superintelligence, forecasting and civilization agency",
+    "sections": [
+      {
+        "heading": "Reference and reading guide",
+        "body": "Lex Fridman Podcast #506, Threat of Superintelligent AI and the Future of Human Civilization. Transcript: https://lexfridman.com/daniel-kokotajlo-transcript/\nKey chapters: 02:15:16 critical transition by 2028; 02:40:25 meaning; 03:10:56 forecasting; 03:24:12 Great Filter. The transcript is a primary source for what the speakers said, not independent proof of their empirical claims. Its publisher notes potential transcription errors."
+      },
+      {
+        "heading": "Forecasting methodology",
+        "body": "The interview recommends beginning with observed trends, testing their continuation against contrary considerations, and building internally coherent scenarios. The speaker's late-2028 estimate of roughly 50% concerns a possible loss-of-influence threshold associated with advanced AI research automation; it is not a 50% extinction estimate. Treat this as his subjective judgment, not a RealityAxis prior. [Unverified] Model behavior not guaranteed."
+      },
+      {
+        "heading": "Cross-reference: model evolution",
+        "body": "AI 2027, published April 3, 2025, is a scenario with alternative outcomes: https://ai-2027.com/. The AI Futures Model December 31, 2025 update explains why revised estimates of full coding automation moved about 3–5 years later: diminishing returns, weaker pre-milestone R&D uplift, compute/labor input revisions and experiment compute. https://blog.aifutures.org/p/ai-futures-model-dec-2025-update\nInteractive model: https://www.aifuturesmodel.com/about\nAI 2040 Plan A is a normative proposal for slowing superintelligence development, not a forecast that 2040 is its expected arrival date: https://ai-2040.com/."
+      },
+      {
+        "heading": "RealityAxis interpretation [Inference]",
+        "body": "Our founding thesis emphasizes capability to manipulate physical reality. Add an independent human agency dimension: authorization, ability to interrupt or reverse consequential actions, transparency and distribution of decision rights. Capability growth alone does not imply civilization progress. Distinguish digital R&D acceleration from physical experimentation, energy, manufacturing, regulation and deployment constraints."
+      },
+      {
+        "heading": "Proposed model extension (not implemented)",
+        "body": "Introduce an enabling dependency node AI_R_AND_D_AUTOMATION, separate from the broader RA-03 autonomous science proxy; measure independently audited research-task completion, quality-adjusted productivity, experimental bottlenecks and time to deployment. Consider three alternative branches: fast recursive acceleration, constrained incremental growth, and governance-limited development. Track both positive and negative indicators; no scenario weight is assigned until explicit assumptions and evidence are recorded. Keep predictive scenarios separate from normative policy preferences. Do not revise RA-01…RA-07 based on this interview alone."
+      },
+      {
+        "heading": "Evidence classification",
+        "body": "Reference type: expert interview and external scenario/model documentation. Store in the journal, not the verified observation ledger. Independent experimental reports and benchmark artifacts would need separate examination before recording factual observations about autonomous AI behavior. Do not infer consciousness or intent from observed outputs alone."
+      }
+    ]
   }
 ]
