@@ -62,5 +62,45 @@
         "body": "Reference type: expert interview and external scenario/model documentation. Store in the journal, not the verified observation ledger. Independent experimental reports and benchmark artifacts would need separate examination before recording factual observations about autonomous AI behavior. Do not infer consciousness or intent from observed outputs alone."
       }
     ]
+  },
+  {
+    "id": "J-20261204-ENERGY-001",
+    "date": "2026-12-04",
+    "kind": "Research agenda · Energy, Entropy & Intelligence",
+    "title": "Beyond energy abundance: useful work and intelligence per joule",
+    "sections": [
+      {
+        "heading": "Research question",
+        "body": "Năng lượng là giới hạn, ai cũng biết, nhưng tại sao sau AI boom nó được nói đến nhiều hơn? Làm thế nào tối ưu năng lượng, hạn chế phát nhiệt và thu hồi nhiệt, tăng hiệu suất? RealityAxis mở một trục nghiên cứu bổ trợ RA-04: Energy Efficiency & Exergy. Không thay đổi định nghĩa hay prior của RA-04 (fusion proxy)."
+      },
+      {
+        "heading": "Observed context",
+        "body": "IEA reports 2025 electricity demand growth of 3% globally and 17% for data centres; AI-focused data-centre electricity use grew 50%. Different denominators, not shares of global demand. https://www.iea.org/reports/key-questions-on-energy-and-ai/executive-summary ; https://www.iea-4e.org/edna/tasks/energy-efficiency-of-data-centres/ . Training, continuous inference, longer reasoning and higher rack density increase demand and local infrastructure constraints. Joule (2026), doi:10.1016/j.joule.2026.102430, models potential 8–20× inference efficiency gains across model, serving and hardware under specified assumptions, not universal measured savings. https://doi.org/10.1016/j.joule.2026.102430"
+      },
+      {
+        "heading": "Thermodynamics and information",
+        "body": "At 300 K the Landauer bound for erasing one equiprobable bit in ideal quasistatic conditions is kBT ln 2 ≈ 2.87e−21 J. This is not the energy per FLOP, token or AI task. Finite speed, reliability, memory movement and system overhead increase actual costs. Dynamic CMOS power approximately α Cload V² f; leakage and interconnect costs remain. Reversible computing is a long-term research direction, not a claim of heat-free computing. https://www.nature.com/articles/s41467-023-36020-2 ; https://doi.org/10.1109/isscc.2014.6757323"
+      },
+      {
+        "heading": "Energy versus exergy",
+        "body": "Energy is conserved; exergy (maximum useful work relative to the environment) is degraded through irreversibility. For an ideal heat reservoir at T with ambient T0, B=Q(1−T0/T), temperatures in kelvin. At 60°C vs 25°C only about 10.5% of heat is theoretically convertible to work; at 300°C about 48.0%. Actual recovery is lower. Almost all electricity used by a data centre eventually becomes heat within or beyond its boundary; liquid cooling does not remove the heat generation mechanism, but can reduce auxiliary electricity and improve useful heat recovery. Direct heat use may be more appropriate than electricity generation. Count heat pump power, water, seasonal demand and heat transport."
+      },
+      {
+        "heading": "Research portfolio",
+        "body": "EN-01 Algorithm/model: smaller fit-for-task models, quantization, pruning/distillation, caching, early exit and routing; measure quality, energy and latency. EN-02 Architecture: reduce data movement; memory locality, near-memory/in-memory, sparse and event-driven computing, photonic links and reversible logic research. EN-03 Power: DVFS, power caps, utilization, UPS/PSU losses, grid-aware scheduling with workload deadlines. EN-04 Thermal: direct-to-chip liquid cooling, warm-water loops, immersion where appropriate, free cooling, WUE and reliability. EN-05 Heat reuse: heat exchangers, heat pumps, nearby industrial/district heat sinks; compare ORC only where temperature and economics support it. EN-06 System: demand rebound, supply diversity, storage, carbon and lifecycle costs. EN-07 Industry: energy intensity and exergy destruction per functional output, including clinker, motors, logistics and compressed air. Source: https://www.ashrae.org/technical-resources/topics-and-initiatives/ai-data-center/energy-and-thermal-efficiency ; https://www.iea.org/articles/driving-energy-efficiency-in-heavy-industries"
+      },
+      {
+        "heading": "Measurement protocol",
+        "body": "Use wall/facility energy integrated over time; separate GPU, node, IT and facility boundaries. Primary metric: joules per accepted task at fixed quality and latency; tokens/J secondary (tokens are not value). Record workload, model, hardware, precision, concurrency, ambient temperature, measurement instrument, run count, variance, idle attribution. PUE=facility electricity/IT electricity; ERF=reused energy/facility energy over identical period and boundary; ERE=PUE×(1−ERF). Report WUE, carbon intensity, cost, thermal temperatures, reliability and lifecycle impacts. Do not count heat recovery as reduction in the data centre electricity bill. MLPerf Power reference: https://doi.org/10.1109/MM.2026.3700126"
+      },
+      {
+        "heading": "Illustrative scenario (not measured)",
+        "body": "Fixed IT load 100 MW at PUE 1.40 requires 140 MW total; PUE 1.15 requires 115 MW. Difference 25 MW, 17.86% of original facility load, or 219 GWh/year at 8760 hours. If model/system efficiency also halves IT energy for same completed work, facility demand is 57.5 MW, 58.93% below baseline. If demand grows 3×, facility demand becomes 172.5 MW (23.21% above baseline), illustrating rebound. Do not add overlapping savings."
+      },
+      {
+        "heading": "30-day research agenda (proposed)",
+        "body": "Week 1: establish source registry and benchmark schema, energy/exergy boundary definitions. Week 2: collect reproducible results for fixed-quality AI workloads, normalize to joules per accepted task. Week 3: model PUE, heat quality, useful sink demand, heat pump COP, water and carbon sensitivity; compare with industrial energy case studies. Week 4: publish candidate short-horizon hypotheses with resolution criteria and base rates; review counterexamples and rebound. No new calibrated probabilities assigned. Every weekly Reality Review should check this track alongside original forecasts; no extra duplicated scheduler."
+      }
+    ]
   }
 ]
