@@ -102,5 +102,29 @@
         "body": "Week 1: establish source registry and benchmark schema, energy/exergy boundary definitions. Week 2: collect reproducible results for fixed-quality AI workloads, normalize to joules per accepted task. Week 3: model PUE, heat quality, useful sink demand, heat pump COP, water and carbon sensitivity; compare with industrial energy case studies. Week 4: publish candidate short-horizon hypotheses with resolution criteria and base rates; review counterexamples and rebound. No new calibrated probabilities assigned. Every weekly Reality Review should check this track alongside original forecasts; no extra duplicated scheduler."
       }
     ]
+  },
+  {
+    "id": "J-20261213-REVIEW",
+    "date": "2026-12-13",
+    "kind": "Weekly research review",
+    "title": "Robot adoption and the discipline of energy measurement",
+    "sections": [
+      {
+        "heading": "Robot công nghiệp",
+        "body": "Công bố 24/09/2026, trước baseline; mới đối với ledger, không phải tin tuần này. Ngày sự kiện là cuối kỳ thống kê. IFR thống kê triển khai thương mại; tăng 11%, châu Âu giảm 14%; dự báo 806.000 năm 2029 chưa phải quan sát. Cụm IFR WR2026 gồm thông cáo và báo cáo, không độc lập. Số sơ bộ tháng 6 là 621.000, dùng số chính thức. Nguồn: https://ifr.org/img/worldrobotics/Executive_Summary_WR_2026_-_Industrial_Robots.pdf; 603.307/1.000.000 = 60,3%; CAGR cần thiết trong 10 năm khoảng 5,2%. Không dùng số robot tồn tại hay dự báo IFR làm kết quả thực tế."
+      },
+      {
+        "heading": "Các giả thuyết còn lại",
+        "body": "RA-02: Danh mục FDA chưa được thẩm định từng cơ chế phản ứng nội sinh. Phê duyệt gene therapy không đồng nghĩa tế bào phản ứng tín hiệu.\nRA-03: Chưa có census DOI và kiểm tra phương pháp. Tự động hóa một bước không đủ vòng lặp.\nRA-04: Chưa xác minh điện ròng thương mại 1 TWh/12 tháng. Năng lượng phản ứng không phải điện ròng.\nRA-05: Chưa xác minh doanh số kiểm toán. Demo lab không phải doanh số.\nRA-06: Chưa xác minh doanh thu phần cứng tính toán đủ điều kiện. Liên kết quang không phải tính toán.\nRA-07: Chưa xác minh registry người dùng cấy ghép đang hoạt động. Số ca thử nghiệm không phải người dùng đang hoạt động. FDA registry: https://www.fda.gov/vaccines-blood-biologics/cellular-gene-therapy-products/approved-cellular-and-gene-therapy-products. Chưa kiểm tra đầy đủ nhãn; không nhập evidence."
+      },
+      {
+        "heading": "Energy, Entropy & Intelligence",
+        "body": "EN-01 đo J/nhiệm vụ đạt chuẩn; EN-02 đo cả bộ nhớ và truyền dữ liệu; EN-03 tích phân công suất toàn node, kiểm soát latency; EN-04 đo PUE và WUE cùng kỳ; EN-05 đo nhiệt độ, duty, COP và nhu cầu nhiệt thực tế; EN-06 theo dõi tổng điện và tăng nhu cầu; EN-07 cân bằng vật chất, nhiệt và điện trên đơn vị sản phẩm đạt chuẩn. Chưa có benchmark mới được xác minh kỳ này. Ví dụ giả định: hiệu suất gấp đôi, nhu cầu gấp ba, PUE không đổi thì tổng điện tăng 50%. Không suy ra exergy từ PUE. Nguồn phương pháp đã có: https://www.iea-4e.org/edna/tasks/energy-efficiency-of-data-centres/ . Đề xuất chỉ báo 90 ngày: ít nhất một benchmark công khai có đo điện toàn node, chất lượng và latency tương đương, giảm J/nhiệm vụ ít nhất 20% so với baseline được công bố; chưa gán xác suất."
+      },
+      {
+        "heading": "Tiến độ và giới hạn",
+        "body": "Đã đọc README, engine-plan, baseline, evidence, reviews và journal. Kỳ 06–12/12 yêu cầu source registry, ingestion và test; chưa xác minh code/test. Kỳ 13–19/12 yêu cầu 21 leading indicators và replay; chưa xác minh. Không tuyên bố engine tự động hoàn thành, không resolve, không hiệu chuẩn. Cần phân biệt dữ liệu lịch sử mới nhập với tin mới sau baseline."
+      }
+    ]
   }
 ]
