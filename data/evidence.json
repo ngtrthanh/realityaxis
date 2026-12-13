@@ -1,1 +1,13 @@
-[]
+[
+  {
+    "id": "E-RA01-IFR-WR2026-2025-INSTALL",
+    "forecastId": "RA-01",
+    "title": "IFR: 603.307 robot công nghiệp lắp mới năm 2025",
+    "url": "https://ifr.org/img/worldrobotics/Executive_Summary_WR_2026_-_Industrial_Robots.pdf",
+    "eventDate": "2025-12-31",
+    "observedDate": "2026-12-13",
+    "direction": "support",
+    "strength": 2,
+    "note": "Công bố 24/09/2026, trước baseline; mới đối với ledger, không phải tin tuần này. Ngày sự kiện là cuối kỳ thống kê. IFR thống kê triển khai thương mại; tăng 11%, châu Âu giảm 14%; dự báo 806.000 năm 2029 chưa phải quan sát. Cụm IFR WR2026 gồm thông cáo và báo cáo, không độc lập. Số sơ bộ tháng 6 là 621.000, dùng số chính thức."
+  }
+]
